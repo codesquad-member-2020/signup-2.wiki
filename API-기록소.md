@@ -12,7 +12,6 @@
 | get |/api/users/signup-check   | type&value | 204 | - | accountId, email, phoneNumber 중복 존재하지 않는다. |
 | post |/api/users   | - |  201  | - | 회원 가입을 한다.|
 | post |/api/users   | - |  500  | - | 회원 가입이 실패했다.|
-| post |/api/auth/signin   | - |  202  | cookie  | 로그인에 성공했다.|
-| post |/api/auth/signin      | - |  401  | - | 비밀번호가 일치하지 않음.|
-| post |/api/auth/signin      | - |  404  | - | 회원이 존재하지 않음.|
+| post |/api/auth/login   | - |  202  | cookie  | 로그인에 성공했다.|
+| post |/api/auth/login      | - |  401  | - | 비밀번호가 일치하지 않음.|
 | ~get~ |~/api/users/{id}~   | - |  ~200~  | ~{ password를 제외한 user entity }~  | ~해당 id의 개인 정보를 제공한다.~|
